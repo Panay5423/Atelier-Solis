@@ -1,0 +1,6 @@
+{
+  "name": "Atelier Solis",
+  "description": "Luxury unisex hair, skin, grooming, makeup, and spa salon with online appointment booking, stylist profiles, membership packages, customer portal, and studio management console.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
